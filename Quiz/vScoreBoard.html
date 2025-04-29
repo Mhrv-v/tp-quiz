@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scoreboard</title>
+
+    <link rel="stylesheet" href="./css/scoreboard.css">
+    <link rel="stylesheet" href="./css/audio.css">
+    <link rel="icon" href="Assets\4TUNE logo.png" type="image/x-icon" />
+</head>
+<body>
+
+    <div class="home-container">
+        <button class="btn-home" onclick="goHome()">🏠</button>
+    </div>
+    <div id="audioContainer"></div>
+
+    <h1 class="title">HOBBY : VOLLEYBALL</h1>
+
+    <div class="score-container">
+        <h1 class="score-p">Your Score is:</h1>
+        <p id="score-display"></p>
+
+        <button id="action-button" class="btn btn-primary submit-quiz"></button>
+    </div>
+
+    <script src="js/scoreboard/vScoreboard.js"></script>
+    <script src="js/home.js"></script>
+    <script src="js/questions/volleyballquestions.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/slideController.js"></script>
+</body>
+</html>

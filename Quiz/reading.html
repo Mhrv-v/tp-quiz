@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/story.css">
+    <link rel="stylesheet" href="./css/audio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <link rel="icon" href="Assets\4TUNE logo.png" type="image/x-icon" />
+    <title>TASK PERFORMANCE</title>
+</head>
+<body>
+    <div class="home-container">
+        <button class="btn-home" onclick="goHome()">🏠</button>
+    </div>
+    <div id="audioContainer"></div>
+
+    <h1 class="title">HOBBY : READING</h1>
+
+    <div class="container">
+        <div class="slider">
+            <div class="carousel-container">
+                <div class="carousel-slide active">
+                    <img src="assets/v1.png" alt="Image 1">
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/v2.png" alt="Image 2">
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/v3.png" alt="Image 3">
+                </div>
+                
+                <button class="carousel-btn prev arrow" onclick="prevSlide()">&#10094;</button>
+                <button class="carousel-btn next arrow" onclick="nextSlide()">&#10095;</button>
+            </div>
+
+        </div>
+        
+        <button type="button" class="btn btn-primary btn-custom start-quiz" data-toggle="modal" data-target="#modal" onclick="startQuiz()">START QUIZ!</button>
+    </div>
+
+    <script src="js/home.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/slideController.js"></script>
+</body>
+</html>
