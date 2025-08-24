@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <title>QR Check-In Kiosk</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="app-header">
+      <h1 class="title">Scan the QR Code</h1>
+      <p class="subtitle">A new code appears every 3 minutes</p>
+    </header>
+
+    <main class="app-main">
+      <div class="qr-card" id="qr-card">
+        <div class="qr-stage" id="qr-stage" aria-label="QR code"></div>
+        <svg class="countdown" viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="ring track" cx="60" cy="60" r="54" />
+          <circle class="ring progress" cx="60" cy="60" r="54" id="ring-progress" />
+        </svg>
+        <div class="qr-meta">
+          <div class="valid-label">Valid for</div>
+          <div class="valid-time" id="time-remaining">03:00</div>
+        </div>
+      </div>
+
+      <div class="info-row">
+        <div class="code-id" id="code-id">••••••••</div>
+        <div class="expires" id="expires-label">Expires at —:—</div>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <div class="brand">Your Organization</div>
+    </footer>
+  </div>
+
+  <!-- QRCode library via CDN. To vendor locally, see README. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" integrity="sha512-JH7v0r8a0wQYFQyZQqj3tSefY6/2i9+XHf6YwKc4UBbVQX9Q+qvV8j7z/3g2iPZqkfpX6e2yE8k9YJv1P4vG+A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
