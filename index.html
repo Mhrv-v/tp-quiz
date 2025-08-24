@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Kiosk</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">QR Code Kiosk</h1>
+            <p class="subtitle">Scan to connect</p>
+        </header>
+        
+        <main class="main-content">
+            <div class="qr-container">
+                <div class="qr-wrapper">
+                    <div id="qr-code" class="qr-code"></div>
+                    <div class="qr-overlay">
+                        <div class="scan-animation"></div>
+                    </div>
+                </div>
+                
+                <div class="info-section">
+                    <div class="timer-container">
+                        <div class="timer-label">Next QR Code in:</div>
+                        <div class="timer" id="timer">03:00</div>
+                    </div>
+                    
+                    <div class="instructions">
+                        <p>Point your camera at the QR code above</p>
+                        <p>to scan and connect</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <div class="status-indicator">
+                <div class="status-dot active"></div>
+                <span class="status-text">System Active</span>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
